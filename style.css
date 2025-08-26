@@ -1,0 +1,373 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@600&family=Poppins:wght@300;400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: black;
+}
+
+.back {
+  height: 75vh;
+  background-image: url("netflix-background.jpeg");
+  background-position: center center;
+  background-size: max(1200px 100vw);
+  background-repeat: no repeat;
+  position: relative;
+
+}
+
+.box {
+  height: 75vh;
+  width: 100%;
+  background-color: black;
+  opacity: 0.69;
+
+
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-around;
+  padding: 30px 30px;
+  gap: 45px
+}
+
+.logo img {
+  filter: brightness(0.7);
+  filter: blur(1px);
+  z-index: auto;
+  position: relative;
+  z-index: 10;
+}
+
+.text {
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 70px;
+}
+
+.text> :nth-child(1) {
+  font-family: 'Poppins', sans-serif;
+  font-weight: bolder;
+  font-size: 30px;
+  text-align: center;
+}
+
+.text> :nth-child(2) {
+  font-weight: 400;
+  font-size: 15px;
+  text-align: center;
+}
+
+.text> :nth-child(3) {
+  font-weight: 400;
+  font-size: 15px;
+  text-align: center;
+
+
+}
+
+.text2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  position: relative;
+
+}
+
+.text2>input {
+  color: white;
+  background-color: rgb(248, 242, 242);
+  font-size: 10px;
+  font-weight: bold;
+  padding: 3px 10px;
+  border-radius: 5px;
+
+}
+
+.btn {
+  padding: 3px 8px;
+  font-weight: 400;
+  color: white;
+  background-color: rgba(248, 243, 243, 0.021);
+  border-radius: 4px;
+  border: 1px solid white;
+  cursor: pointer;
+
+}
+
+.btn-red {
+  padding: 3px 8px;
+  font-weight: 400;
+  color: aliceblue;
+  background-color: red;
+  border: 1px solid black;
+  border-radius: 3px;
+
+}
+.seperation{
+  height: 3px;
+  width: 100%;
+  background-color: rgb(108, 108, 108);
+}
+.first1{
+  color: white;
+  display: flex;
+  justify-content: center;
+ align-items: flex-start;
+  flex-direction: column;
+  height: 60vh;
+  
+}
+.first1 :nth-child(1){
+  font-family: 'Poppins', sans-serif;
+  font-weight: bolder;
+  font-size: 30px;
+
+}
+.first1 :nth-child(2){
+  font-family: 'Poppins', sans-serif;
+}
+.first{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+  justify-content: center;
+  gap:45px;
+  position: relative;
+  
+
+}
+.first2{
+  position: relative;
+}
+.first2 video{
+  position: absolute;
+  top:63px;
+  right:57px;
+}
+.seperation2{
+  height: 3px;
+  width: 100%;
+  background-color: rgb(108, 108, 108);
+}
+.big{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 50px;
+}
+.content{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  flex-direction: column;
+  font-family:'Poppins', sans-serif ;
+}
+ .content >:nth-child(1){
+  font-weight: bolder;
+  font-size: 30px;
+ }
+.seperation3{
+  height: 3px;
+  width: 100%;
+  background-color: rgb(108, 108, 108);
+
+}
+.small{
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 50px;
+}
+.contentss{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  flex-direction: column;
+  font-family:'Poppins', sans-serif ;
+
+}
+ .contentss >:nth-child(1){
+  font-weight: bolder;
+  font-size: 30px;
+ }
+.place{
+  position: relative;
+}
+.place video{
+  position: absolute;
+  top:63px;
+  right:57px;
+}
+.seperation4{
+    height: 3px;
+  width: 100%;
+  background-color: rgb(108, 108, 108);
+
+
+}
+.kiddcontent{
+  color:white;
+  font-family:'Poppins', sans-serif ;
+  font-size: medium;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ flex-direction: column;
+
+}
+.kiddocontainer{
+  padding: 60px 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+ justify-content: space-around;
+ justify-content: center;
+ gap:50px;
+}
+.kiddcontent>:nth-child(1){
+  font-size: xx-large;
+  font-family:'Poppins', sans-serif  ;
+  font-weight: bolder;
+}
+.seperation5{
+    height: 3px;
+  width: 100%;
+  background-color: rgb(108, 108, 108);
+
+
+}
+.faq h2 {
+    text-align: center;
+    font-size: 48px;
+}
+
+.faq {
+    background: black;
+    color: white;
+    padding: 50px 50px;
+    padding-top: 90px;
+}
+
+.faqbox:hover {
+    background-color: #414141;
+    color: white;
+}
+
+.faqbox svg {
+    filter: invert(1);
+}
+
+.faqbox {
+    transition: all 1s ease-out;
+    font-size: 15px;
+    display: flex;
+    justify-content: space-between;
+    background-color: #2d2d2d;
+    padding: 20px;
+    max-width: 40vw;
+    margin: 34px auto;
+    cursor: pointer;
+}
+
+footer {
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+    padding: 60px;
+}
+.footer:hover{
+  background-color: lightslategray;
+}
+footer .questions {
+    padding: 34px 0;
+}
+
+
+.footer {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+}
+
+
+
+@media screen and (max-width: 1300px) {
+
+    nav{
+        max-width: 90vw;
+    }
+
+    .first {
+        flex-wrap: wrap;
+    }
+
+    .secImg img {
+        width: 305px;
+    }
+
+    .secImg video {
+        width: 305px;
+    }
+
+    .hero> :nth-child(1) {
+        font-size: 32px;
+    }
+
+    .hero> :nth-child(2) {
+        font-size: 18px;
+    }
+
+    .hero> :nth-child(3) {
+        font-size: 18px;
+    }
+
+    .hero-buttons {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+    }
+
+    .faq h2 {
+        text-align: center;
+        font-size: 32px;
+    }
+
+    footer {
+        max-width: 90vw;
+        padding: 75px 0;
+    }
+
+    .footer-item{
+        align-items: center;
+    }
+ 
+
+}
+
+.footer a {
+    font-size: 10px;
+    color: white;
+}
+
+.footer-item {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
